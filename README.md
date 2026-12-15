@@ -35,7 +35,7 @@ Runs install, lint, tests (unit + e2e), and build for Node.js projects managed w
 
 - **Trigger:** `workflow_call`
 - **Runner:** `ubuntu-26.04`
-- **Toolchain:** Node.js 24, pnpm 11.0.9 (via `pnpm/action-setup@v6`)
+- **Toolchain:** Node.js 26, pnpm 11.0.9 (via `pnpm/action-setup@v6`)
 - **Steps:**
     - `pnpm install --frozen-lockfile`
     - `pnpm lint`
